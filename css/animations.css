@@ -1,0 +1,616 @@
+/* ===================================================
+   ROILINK
+   Animations Stylesheet
+=================================================== */
+
+
+/* ===================================================
+   LOADER
+=================================================== */
+
+@keyframes spin{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+@keyframes logoFloat{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+}
+
+
+/* ===================================================
+   BLINKING CURSOR
+=================================================== */
+
+@keyframes blink{
+
+    0%,50%{
+
+        opacity:1;
+
+    }
+
+    51%,100%{
+
+        opacity:0;
+
+    }
+
+}
+
+
+/* ===================================================
+   FLOATING CARDS
+=================================================== */
+
+@keyframes float{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-16px);
+
+    }
+
+}
+
+@keyframes floatReverse{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(16px);
+
+    }
+
+}
+
+
+/* ===================================================
+   HERO GLOW
+=================================================== */
+
+@keyframes glowPulse{
+
+    0%,100%{
+
+        opacity:.15;
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        opacity:.3;
+
+        transform:scale(1.08);
+
+    }
+
+}
+
+
+/* ===================================================
+   GRID MOVEMENT
+=================================================== */
+
+@keyframes gridMove{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(55px);
+
+    }
+
+}
+
+
+/* ===================================================
+   FADE UP
+=================================================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(45px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ===================================================
+   FADE DOWN
+=================================================== */
+
+@keyframes fadeDown{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ===================================================
+   FADE LEFT
+=================================================== */
+
+@keyframes fadeLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+
+/* ===================================================
+   FADE RIGHT
+=================================================== */
+
+@keyframes fadeRight{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+
+/* ===================================================
+   SCALE IN
+=================================================== */
+
+@keyframes scaleIn{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.85);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+/* ===================================================
+   BOUNCE
+=================================================== */
+
+@keyframes bounce{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+}
+
+
+/* ===================================================
+   BUTTON SHINE
+=================================================== */
+
+@keyframes shine{
+
+    from{
+
+        transform:translateX(-150%);
+
+    }
+
+    to{
+
+        transform:translateX(300%);
+
+    }
+
+}
+
+
+/* ===================================================
+   ROTATE
+=================================================== */
+
+@keyframes rotateSlow{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+
+/* ===================================================
+   PULSE
+=================================================== */
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+        box-shadow:0 0 0 rgba(89,196,74,.5);
+
+    }
+
+    50%{
+
+        transform:scale(1.05);
+
+        box-shadow:0 0 28px rgba(89,196,74,.35);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+        box-shadow:0 0 0 rgba(89,196,74,0);
+
+    }
+
+}
+
+
+/* ===================================================
+   SCROLL INDICATOR
+=================================================== */
+
+@keyframes scroll{
+
+    0%{
+
+        transform:translateY(0);
+
+        opacity:1;
+
+    }
+
+    70%{
+
+        opacity:.3;
+
+    }
+
+    100%{
+
+        transform:translateY(18px);
+
+        opacity:0;
+
+    }
+
+}
+
+
+/* ===================================================
+   WAVE
+=================================================== */
+
+@keyframes wave{
+
+    0%{
+
+        transform:rotate(0deg);
+
+    }
+
+    25%{
+
+        transform:rotate(12deg);
+
+    }
+
+    50%{
+
+        transform:rotate(-8deg);
+
+    }
+
+    75%{
+
+        transform:rotate(8deg);
+
+    }
+
+    100%{
+
+        transform:rotate(0deg);
+
+    }
+
+}
+
+
+/* ===================================================
+   HOVER LIFT
+=================================================== */
+
+@keyframes lift{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-10px);
+
+    }
+
+}
+
+
+/* ===================================================
+   SCROLL REVEAL
+=================================================== */
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(50px);
+
+    transition:
+
+        opacity .8s ease,
+
+        transform .8s ease;
+
+}
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+/* ===================================================
+   HERO ELEMENTS
+=================================================== */
+
+.hero-content{
+
+    animation:fadeLeft 1s ease;
+
+}
+
+.hero-image{
+
+    animation:fadeRight 1s ease;
+
+}
+
+.hero-glow{
+
+    animation:glowPulse 6s ease-in-out infinite;
+
+}
+
+.hero-grid{
+
+    animation:gridMove 8s linear infinite;
+
+}
+
+
+/* ===================================================
+   FLOATING CARDS
+=================================================== */
+
+.card-one{
+
+    animation:float 4s ease-in-out infinite;
+
+}
+
+.card-two{
+
+    animation:floatReverse 5s ease-in-out infinite;
+
+}
+
+.card-three{
+
+    animation:float 5.5s ease-in-out infinite;
+
+}
+
+.card-four{
+
+    animation:floatReverse 4.5s ease-in-out infinite;
+
+}
+
+
+/* ===================================================
+   BRAIN IMAGE
+=================================================== */
+
+.brain-circle{
+
+    animation:
+
+        pulse 4s ease infinite,
+
+}
+
+
+/* ===================================================
+   SCROLL INDICATOR
+=================================================== */
+
+.scroll-indicator span{
+
+    animation:scroll 1.8s infinite;
+
+}
+
+
+/* ===================================================
+   WHATSAPP BUTTON
+=================================================== */
+
+.whatsapp-button{
+
+    animation:pulse 2.5s infinite;
+
+}
+
+
+/* ===================================================
+   BACK TO TOP
+=================================================== */
+
+.back-to-top:hover{
+
+    animation:bounce .7s;
+
+}
+
+/* ================================================== */
+
+/* ======================================
+   Reveal Animation
+====================================== */
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(70px);
+
+    transition:
+
+        opacity .9s ease,
+
+        transform .9s ease;
+
+}
+
+.reveal.revealed{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}

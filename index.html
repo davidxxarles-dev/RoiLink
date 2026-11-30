@@ -1,0 +1,1663 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- ========================= -->
+    <!-- META TAGS -->
+    <!-- ========================= -->
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="RoiLink - AI-powered language solutions, localization, annotation, transcription and intelligent data services.">
+
+    <meta
+        name="keywords"
+        content="AI, Annotation, Localization, Translation, RoiLink, Artificial Intelligence">
+
+    <meta
+        name="author"
+        content="RoiLink">
+
+    <title>RoiLink | AI Solutions for Global Businesses</title>
+
+    <!-- ========================= -->
+    <!-- FAVICON -->
+    <!-- ========================= -->
+
+    <link
+        rel="icon" sizes="any"
+        href="assets/images/favicon.png">
+
+    <!-- ========================= -->
+    <!-- GOOGLE FONTS -->
+    <!-- ========================= -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- ========================= -->
+    <!-- FONT AWESOME -->
+    <!-- ========================= -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <!-- ========================= -->
+    <!-- CSS FILES -->
+    <!-- ========================= -->
+
+    <link
+        rel="stylesheet"
+        href="css/style.css">
+
+    <link
+        rel="stylesheet"
+        href="css/animations.css">
+
+    <link
+        rel="stylesheet"
+        href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- ========================================= -->
+    <!-- LOADING SCREEN -->
+    <!-- ========================================= -->
+
+    <div id="loader">
+
+        <div class="loader-content">
+    
+            <img
+                src="assets/logo.png"
+                class="loader-logo"
+                alt="RoiLink Logo">
+    
+            <div class="progress-ring">
+    
+                <svg width="150" height="150">
+    
+                    <circle
+                        class="progress-bg"
+                        cx="75"
+                        cy="75"
+                        r="65"/>
+    
+                    <circle
+                        class="progress"
+                        cx="75"
+                        cy="75"
+                        r="65"/>
+    
+                </svg>
+    
+                <div class="progress-number">
+    
+                    <span id="progress-value">0%</span>
+    
+                </div>
+    
+            </div>
+    
+            <p id="loader-text">
+    
+                Initializing AI Engine...
+    
+            </p>
+    
+        </div>
+    
+    </div>
+
+    <!-- ========================================= -->
+    <!-- SCROLL PROGRESS BAR -->
+    <!-- ========================================= -->
+
+    <div id="progress-bar"></div>
+
+    <!-- ========================================= -->
+    <!-- HEADER -->
+    <!-- ========================================= -->
+
+    <header id="header">
+
+        <nav class="navbar">
+
+            <!-- Logo -->
+
+            <a href="index.html" class="logo">
+
+                <img
+                    src="assets/logo.png"
+                    alt="RoiLink">
+
+            </a>
+
+            <!-- Desktop Navigation -->
+
+            <ul class="nav-links">
+
+                <li><a href="#" class="active">Home</a></li>
+
+                <li><a href="about.html">About</a></li>
+
+            </ul>
+
+            <!-- ========================= -->
+            <!-- NAVBAR ACTIONS -->
+            <!-- ========================= -->
+
+            <div class="nav-actions">
+
+                <!-- Theme Toggle -->
+
+                <button
+                    id="theme-toggle"
+                    class="theme-toggle"
+                    aria-label="Toggle Theme">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </button>
+
+                <!-- Contact Button -->
+
+                <a
+                    href="contact.html"
+                    class="contact-btn">
+
+                    Get Started
+
+                </a>
+
+                <!-- Mobile Menu Button -->
+
+                <button
+                    id="menu-btn"
+                    class="menu-btn"
+                    aria-label="Open Menu">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+        <!-- ========================= -->
+        <!-- MOBILE MENU -->
+        <!-- ========================= -->
+
+        <div class="mobile-menu" id="mobile-menu">
+
+            <button
+                class="close-menu"
+                id="close-menu">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+            <ul>
+
+                <li><a href="#" class="active">Home</a></li>
+
+                <li><a href="about.html">About</a></li>
+
+                <li><a href="contact.html" class="contact-btn
+                    ">Get Started</a></li>
+
+            </ul>
+
+            <div class="mobile-theme">
+
+                <button
+                    id="mobile-theme-toggle"
+                    class="theme-toggle">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ===================================== -->
+    <!-- HERO SECTION -->
+    <!-- ===================================== -->
+
+    <main>
+
+        <section id="home" class="hero reveal">
+
+            <!-- Animated Background -->
+
+            <div class="hero-grid"></div>
+
+            <div class="hero-glow glow-one"></div>
+
+            <div class="hero-glow glow-two"></div>
+
+            <div id="particles"></div>
+
+            <div class="container hero-container">
+
+                <!-- Left Side -->
+
+                <div class="hero-content">
+
+                    <span class="hero-tag">
+
+                        🚀 AI-Powered Language Solutions
+
+                    </span>
+
+                    <h1>
+
+                        Intelligent Solutions
+
+                        <span>
+
+                            For A
+
+                        </span>
+
+                                                <span class="gradient-text">
+
+                            Global Business.
+
+                        </span>
+
+                    </h1>
+
+                    <!-- ========================= -->
+                    <!-- Typing Animation -->
+                    <!-- ========================= -->
+
+                    <h3 class="typing-wrapper">
+
+                        We
+
+                        <span id="typing-text"></span>
+
+                        <span class="cursor">|</span>
+
+                    </h3>
+
+                    <!-- ========================= -->
+                    <!-- Description -->
+                    <!-- ========================= -->
+
+                    <p class="hero-description">
+
+                        RoiLink empowers businesses through cutting-edge AI
+                        language technologies, intelligent data solutions,
+                        localization, transcription, annotation, and
+                        multilingual services that help brands scale globally.
+
+                    </p>
+
+                    <!-- ========================= -->
+                    <!-- Hero Buttons -->
+                    <!-- ========================= -->
+
+                    <div class="hero-buttons">
+
+                        <a
+                            href="#services"
+                            class="btn btn-primary">
+
+                            Explore Services
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                        <a
+                            href="contact.html"
+                            class="btn btn-secondary">
+
+                            Talk to an Expert
+
+                        </a>
+
+                    </div>
+
+                    <!-- ========================= -->
+                    <!-- Trust Badge -->
+                    <!-- ========================= -->
+
+                    <div class="trust-badge">
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                        Trusted by businesses across
+                        multiple industries.
+
+                    </div>
+
+                </div>
+
+                <!-- ========================= -->
+                <!-- Hero Right -->
+                <!-- ========================= -->
+
+                <div class="hero-image">
+
+                        <img
+                            src="assets/images/uiop.png"
+                            alt="Artificial Intelligence">
+
+                    <!-- Floating Card -->
+
+                    <div class="floating-card card-one">
+
+                        <i class="fa-solid fa-language"></i>
+
+                        <span>Localization</span>
+
+                    </div>
+
+                    <div class="floating-card card-two">
+
+                        <i class="fa-solid fa-microchip"></i>
+
+                        <span>AI Annotation</span>
+
+                    </div>
+
+                    <div class="floating-card card-three">
+
+                        <i class="fa-solid fa-wave-square"></i>
+
+                        <span>Transcription</span>
+
+                    </div>
+
+                    <div class="floating-card card-four">
+
+                        <i class="fa-solid fa-database"></i>
+
+                        <span>Data Collection</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ========================= -->
+            <!-- Scroll Indicator -->
+            <!-- ========================= -->
+
+            <div class="scroll-indicator">
+
+                <span></span>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- COUNTER SECTION -->
+        <!-- ===================================== -->
+
+        <section class="stats-section reveal">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span class="section-tag">
+
+                        OUR IMPACT
+
+                    </span>
+
+                    <h2>
+
+                        Delivering Results That Speak for Themselves
+
+                    </h2>
+
+                    <p>
+
+                        RoiLink partners with organizations worldwide to
+                        deliver scalable AI-powered language solutions with
+                        exceptional quality and speed.
+
+                    </p>
+
+                </div>
+
+                <div class="stats-grid">
+
+                    <!-- Stat 1 -->
+
+                    <div class="stat-card glass">
+
+                        <div class="stat-icon">
+
+                            <i class="fa-solid fa-globe"></i>
+
+                        </div>
+
+                        <h3>
+
+                            <span
+                                class="counter"
+                                data-target="500">
+                                0
+                            </span>+
+
+                        </h3>
+
+                        <p>
+
+                            Languages Supported
+
+                        </p>
+
+                    </div>
+
+                    <!-- Stat 2 -->
+
+                    <div class="stat-card glass">
+
+                        <div class="stat-icon">
+
+                            <i class="fa-solid fa-users"></i>
+
+                        </div>
+
+                        <h3>
+
+                            <span
+                                class="counter"
+                                data-target="10000">
+                                0
+                            </span>+
+
+                        </h3>
+
+                        <p>
+
+                            Expert Contributors
+
+                        </p>
+
+                    </div>
+
+                    <!-- Stat 3 -->
+
+                    <div class="stat-card glass">
+
+                        <div class="stat-icon">
+
+                            <i class="fa-solid fa-file-lines"></i>
+
+                        </div>
+
+                        <h3>
+
+                            <span
+                                class="counter"
+                                data-target="1000000">
+                                0
+                            </span>+
+
+                        </h3>
+
+                        <p>
+
+                            Tasks Successfully Completed
+
+                        </p>
+
+                    </div>
+
+                    <!-- Stat 4 -->
+
+                    <div class="stat-card glass">
+
+                        <div class="stat-icon">
+
+                            <i class="fa-solid fa-handshake"></i>
+
+                        </div>
+
+                        <h3>
+
+                            <span
+                                class="counter"
+                                data-target="98">
+                                0
+                            </span>%
+
+                        </h3>
+
+                        <p>
+
+                            Client Satisfaction
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- WHAT WE DO -->
+        <!-- ===================================== -->
+
+        <section class="services-section reveal" id="services">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span class="section-tag">
+
+                        WHAT WE DO
+
+                    </span>
+
+                    <h2>
+
+                        AI Solutions Built For Global Growth
+
+                    </h2>
+
+                    <p>
+
+                        From multilingual communication to AI data preparation,
+                        RoiLink provides end-to-end language and data services
+                        that help businesses build smarter products and reach
+                        customers everywhere.
+
+                    </p>
+
+                </div>
+
+                <div class="services-grid">
+
+                    <!-- Localization -->
+
+                    <div class="service-card glass reveal">
+
+                        <div class="service-icon">
+
+                            <i class="fa-solid fa-earth-africa"></i>
+
+                        </div>
+
+                        <h3>Localization</h3>
+
+                        <p>
+
+                            Adapt products, software and content for different
+                            languages, cultures and global markets.
+
+                        </p>
+
+                        <a href="contact.html" class="service-link">
+
+                            Learn More
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                    <!-- TEP -->
+
+                    <div class="service-card glass reveal">
+
+                        <div class="service-icon">
+
+                            <i class="fa-solid fa-language"></i>
+
+                        </div>
+
+                        <h3>
+
+                            Translation, Editing & Proofreading
+
+                        </h3>
+
+                        <p>
+
+                            Accurate human-reviewed translations with
+                            professional editing and proofreading for
+                            enterprise-quality communication.
+
+                        </p>
+
+                        <a href="contact.html" class="service-link">
+
+                            Learn More
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                    <!-- Search Relevance -->
+
+                    <div class="service-card glass reveal">
+
+                        <div class="service-icon">
+
+                            <i class="fa-solid fa-magnifying-glass"></i>
+
+                        </div>
+
+                        <h3>
+
+                            Search Relevance
+
+                        </h3>
+
+                        <p>
+
+                            Improve search engines and AI models through
+                            relevance evaluation and high-quality human
+                            feedback.
+
+                        </p>
+
+                        <a href="contact.html" class="service-link">
+
+                            Learn More
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                    <!-- Transcription -->
+
+                    <div class="service-card glass reveal">
+
+                        <div class="service-icon">
+
+                            <i class="fa-solid fa-microphone-lines"></i>
+
+                        </div>
+
+                        <h3>
+
+                            Transcription
+
+                        </h3>
+
+                        <p>
+
+                            Convert speech into precise, structured text for
+                            media, research, AI training and enterprise
+                            applications.
+
+                        </p>
+
+                        <a href="contact.html" class="service-link">
+
+                            Learn More
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                                        <!-- Data Collection -->
+
+                                        <div class="service-card glass reveal">
+
+                                            <div class="service-icon">
+                    
+                                                <i class="fa-solid fa-database"></i>
+                    
+                                            </div>
+                    
+                                            <h3>
+                    
+                                                Data Collection
+                    
+                                            </h3>
+                    
+                                            <p>
+                    
+                                                Gather diverse, high-quality datasets that power
+                                                machine learning models and AI applications across
+                                                multiple industries.
+                    
+                                            </p>
+                    
+                                            <a
+                                                href="contact.html"
+                                                class="service-link">
+                    
+                                                Learn More
+                    
+                                                <i class="fa-solid fa-arrow-right"></i>
+                    
+                                            </a>
+                    
+                                        </div>
+                    
+                                        <!-- Annotation -->
+                    
+                                        <div class="service-card glass reveal">
+                    
+                                            <div class="service-icon">
+                    
+                                                <i class="fa-solid fa-tags"></i>
+                    
+                                            </div>
+                    
+                                            <h3>
+                    
+                                                Annotation
+                    
+                                            </h3>
+                    
+                                            <p>
+                    
+                                                Deliver accurate text, image, audio and video
+                                                annotation services that improve AI performance
+                                                through expertly labeled datasets.
+                    
+                                            </p>
+                    
+                                            <a
+                                                href="contact.html"
+                                                class="service-link">
+                    
+                                                Learn More
+                    
+                                                <i class="fa-solid fa-arrow-right"></i>
+                    
+                                            </a>
+                    
+                                        </div>
+                    
+                                    </div>
+                    
+                                </div>
+                    
+                            </section>
+                    
+                            <!-- ===================================== -->
+                            <!-- WHY CHOOSE ROILINK -->
+                            <!-- ===================================== -->
+                    
+                            <section class="why-us reveal" id="why-us">
+                    
+                                <div class="container">
+                    
+                                    <div class="section-title">
+                    
+                                        <span class="section-tag">
+                    
+                                            WHY CHOOSE US
+                    
+                                        </span>
+                    
+                                        <h2>
+                    
+                                            Why Businesses Trust RoiLink
+                    
+                                        </h2>
+                    
+                                        <p>
+                    
+                                            We combine human expertise with AI-driven workflows to
+                                            provide scalable, reliable and secure language
+                                            solutions that help organizations expand globally.
+                    
+                                        </p>
+                    
+                                    </div>
+                    
+                                    <div class="why-grid">
+                    
+                                        <!-- Left -->
+
+                                        <div class="why-image">
+
+                                            <img
+                                                src="assets/images/light/ai-chip.png"
+                                                alt="AI Technology"
+                                                id="ai-chip-image">
+                                        
+                                        </div>
+                    
+                                        <!-- Right -->
+                    
+                                        <div class="why-content">
+                    
+                                            <div class="feature-card glass reveal">
+                    
+                                                <div class="feature-icon">
+                    
+                                                    <i class="fa-solid fa-award"></i>
+                    
+                                                </div>
+                    
+                                                <div>
+                    
+                                                    <h3>
+                    
+                                                        Quality First
+                    
+                                                    </h3>
+                    
+                                                    <p>
+                    
+                                                        Every project goes through rigorous quality
+                                                        assurance to guarantee exceptional
+                                                        accuracy.
+                    
+                                                    </p>
+                    
+                                                </div>
+                    
+                                            </div>
+                    
+                                            <div class="feature-card glass reveal">
+                    
+                                                <div class="feature-icon">
+                    
+                                                    <i class="fa-solid fa-lightbulb"></i>
+                    
+                                                </div>
+                    
+                                                <div>
+                    
+                                                    <h3>
+                    
+                                                        Innovation
+                    
+                                                    </h3>
+                    
+                                                    <p>
+                    
+                                                        We leverage cutting-edge AI technologies
+                                                        and continuously improve our workflows to
+                                                        stay ahead.
+                    
+                                                    </p>
+                    
+                                                </div>
+                    
+                                            </div>
+
+                                                                    <!-- Speed -->
+
+                        <div class="feature-card glass reveal">
+
+                            <div class="feature-icon">
+
+                                <i class="fa-solid fa-bolt"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h3>
+
+                                    Fast Delivery
+
+                                </h3>
+
+                                <p>
+
+                                    Optimized AI-assisted workflows allow us
+                                    to deliver projects quickly without
+                                    compromising quality.
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Security -->
+
+                        <div class="feature-card glass reveal">
+
+                            <div class="feature-icon">
+
+                                <i class="fa-solid fa-shield-halved"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h3>
+
+                                    Secure & Confidential
+
+                                </h3>
+
+                                <p>
+
+                                    Your data is protected using secure
+                                    processes and strict confidentiality
+                                    standards at every stage.
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Global -->
+
+                        <div class="feature-card glass reveal">
+
+                            <div class="feature-icon">
+
+                                <i class="fa-solid fa-globe"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h3>
+
+                                    Global Reach
+
+                                </h3>
+
+                                <p>
+
+                                    We support organizations across multiple
+                                    languages and international markets.
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Partnership -->
+
+                        <div class="feature-card glass reveal">
+
+                            <div class="feature-icon">
+
+                                <i class="fa-solid fa-handshake"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h3>
+
+                                    Client Partnership
+
+                                </h3>
+
+                                <p>
+
+                                    We don't just complete projects—we become
+                                    an extension of your team and long-term
+                                    technology partner.
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        
+
+        <!-- ===================================== -->
+        <!-- OUR PROCESS -->
+        <!-- ===================================== -->
+
+        <section class="process-section reveal" id="process">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span class="section-tag">
+
+                        OUR PROCESS
+
+                    </span>
+
+                    <h2>
+
+                        How We Bring Ideas To Life
+
+                    </h2>
+
+                    <p>
+
+                        Every successful project follows a streamlined process
+                        that ensures quality, transparency and timely delivery.
+
+                    </p>
+
+                </div>
+
+                <div class="timeline">
+
+                    <!-- Step 1 -->
+
+                    <div class="timeline-item">
+
+                        <div class="timeline-number">
+
+                            01
+
+                        </div>
+
+                        <div class="timeline-content glass">
+
+                            <h3>
+
+                                Consultation
+
+                            </h3>
+
+                            <p>
+
+                                We discuss your goals, requirements and
+                                timelines to fully understand your project.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Step 2 -->
+
+                    <div class="timeline-item">
+
+                        <div class="timeline-number">
+
+                            02
+
+                        </div>
+
+                        <div class="timeline-content glass">
+
+                            <h3>
+
+                                Planning
+
+                            </h3>
+
+                            <p>
+
+                                Our experts design the most effective workflow
+                                and assign the best specialists to your
+                                project.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                                        <!-- Step 3 -->
+
+                    <div class="timeline-item">
+
+                        <div class="timeline-number">
+
+                            03
+
+                        </div>
+
+                        <div class="timeline-content glass">
+
+                            <h3>
+
+                                Execution
+
+                            </h3>
+
+                            <p>
+
+                                Our specialists leverage AI-assisted workflows
+                                and human expertise to deliver accurate,
+                                scalable, and efficient solutions.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Step 4 -->
+
+                    <div class="timeline-item">
+
+                        <div class="timeline-number">
+
+                            04
+
+                        </div>
+
+                        <div class="timeline-content glass">
+
+                            <h3>
+
+                                Delivery & Support
+
+                            </h3>
+
+                            <p>
+
+                                Receive your completed project on time with
+                                continuous support and revisions whenever
+                                needed.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- CONTACT FORM -->
+        <!-- ===================================== -->
+
+        <section class="contact-section reveal" id="contact">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <span class="section-tag">
+
+                        CONTACT US
+
+                    </span>
+
+                    <h2>
+
+                        Let's Build Something Amazing Together
+
+                    </h2>
+
+                    <p>
+
+                        Have a project in mind? Tell us about it and our team
+                        will get back to you as soon as possible.
+
+                    </p>
+
+                </div>
+
+                <div class="contact-wrapper glass">
+
+                    <form
+                        action="#"
+                        method="POST"
+                        class="contact-form">
+
+                        <div class="input-group">
+
+                            <label for="fullname">
+
+                                Full Name
+
+                            </label>
+
+                            <input
+                                type="text"
+                                id="fullname"
+                                name="fullname"
+                                placeholder="John Doe"
+                                required>
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <label for="email">
+
+                                Work Email
+
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="john@company.com"
+                                required>
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <label for="phone">
+
+                                Phone Number
+
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="phone"
+                                name="phone"
+                                placeholder="+234 XXX XXX XXXX"
+                                required>
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <label for="service">
+
+                                Service Interest
+
+                            </label>
+
+                            <select
+                                id="service"
+                                name="service"
+                                required>
+
+                                <option value="">
+
+                                    Select a Service
+
+                                </option>
+
+                                <option>
+
+                                    Localization
+
+                                </option>
+
+                                <option>
+
+                                    Translation, Editing & Proofreading
+
+                                </option>
+
+                                <option>
+
+                                    Search Relevance
+
+                                </option>
+
+                                <option>
+
+                                    Transcription
+
+                                </option>
+
+                                <option>
+
+                                    Data Collection
+
+                                </option>
+
+                                <option>
+
+                                    Annotation
+
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="input-group full-width">
+
+                            <label for="project">
+
+                                Project Details
+
+                            </label>
+
+                            <textarea
+                                id="project"
+                                name="project"
+                                rows="7"
+                                placeholder="Tell us about your project..."
+                                required></textarea>
+
+                        </div>
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary submit-btn">
+
+                            Send Message
+
+                            <i class="fa-solid fa-paper-plane"></i>
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===================================== -->
+        <!-- WHATSAPP WIDGET -->
+        <!-- ===================================== -->
+
+        <div class="whatsapp-widget" id="whatsapp-widget">
+
+            <button
+                id="whatsapp-toggle"
+                class="whatsapp-button">
+
+                <i class="fab fa-whatsapp"></i>
+
+            </button>
+
+            <div class="whatsapp-box">
+
+                <h3>
+
+                    Chat with RoiLink
+
+                </h3>
+
+                <textarea
+                    id="whatsapp-message"
+                    placeholder="Hi! I'd like to know more about your AI solutions..."></textarea>
+
+                <button
+                    id="start-chat">
+
+                    Start Chat
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- ===================================== -->
+        <!-- CALL TO ACTION -->
+        <!-- ===================================== -->
+
+        <section class="cta-section reveal">
+
+            <div class="container">
+
+                <div class="cta-card glass">
+
+                    <span class="section-tag">
+
+                        LET'S WORK TOGETHER
+
+                    </span>
+
+                    <h2>
+
+                        Ready to Transform Your Business with AI?
+
+                    </h2>
+
+                    <p>
+
+                        Whether you're looking for multilingual content,
+                        AI training data, localization or enterprise language
+                        solutions, RoiLink is ready to help your business
+                        scale globally.
+
+                    </p>
+
+                    <div class="cta-buttons">
+
+                        <a
+                            href="contact.html"
+                            class="btn btn-primary">
+
+                            Let's Talk
+
+                        </a>
+
+                        <a
+                            href="#services"
+                            class="btn btn-secondary">
+
+                            Explore Services
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- FOOTER -->
+        <!-- ===================================== -->
+
+        <footer class="footer">
+
+            <div class="container footer-grid">
+
+                <!-- Company -->
+
+                <div class="footer-column">
+
+                    <img
+                        src="assets/logo-white.png"
+                        alt="RoiLink"
+                        class="footer-logo">
+
+                    <p>
+
+                        Delivering AI-powered language solutions,
+                        localization, annotation, transcription and
+                        intelligent data services worldwide.
+
+                    </p>
+
+                </div>
+
+                <!-- Company -->
+
+                <div class="footer-column">
+
+                    <h3>Company</h3>
+
+                    <ul>
+
+                        <li><a href="#">Home</a></li>
+
+                        <li><a href="about.html">About</a></li>
+
+                        <li><a href="contact.html">Contact</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Services -->
+
+                <div class="footer-column">
+
+                    <h3>Services</h3>
+
+                    <ul>
+
+                        <li>Localization</li>
+
+                        <li>Translation, Editing & Proofreading</li>
+
+                        <li>Search Relevance</li>
+
+                        <li>Transcription</li>
+
+                        <li>Data Collection</li>
+
+                        <li>Annotation</li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Contact -->
+
+                <div class="footer-column">
+
+                    <h3>Contact</h3>
+
+                    <ul>
+
+                        <li>
+
+                            <i class="fa-solid fa-phone"></i>
+
+                            +234 802 733 6086
+
+                        </li>
+
+                        <li>
+
+                            <i class="fa-solid fa-envelope"></i>
+
+                            info@roilink.com
+
+                        </li>
+
+                        <li>
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            Lagos, Nigeria
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>
+
+                    © 2026 RoiLink. All Rights Reserved.
+
+                </p>
+
+            </div>
+
+        </footer>
+
+
+    <!-- ===================================== -->
+    <!-- BACK TO TOP -->
+    <!-- ===================================== -->
+
+    <button
+        id="backToTop"
+        class="back-to-top"
+        aria-label="Back To Top">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+    <!-- ===================================== -->
+    <!-- MOUSE GLOW -->
+    <!-- ===================================== -->
+
+    <div id="cursor-glow"></div>
+
+    <!-- ===================================== -->
+    <!-- PARTICLE CANVAS -->
+    <!-- ===================================== -->
+
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- ===================================== -->
+    <!-- JAVASCRIPT -->
+    <!-- ===================================== -->
+
+    <script src="js/main.js"></script>
+
+    <script src="js/navbar.js"></script>
+
+    <script src="js/theme.js"></script>
+
+    <script src="js/typing.js"></script>
+
+    <script src="js/loader.js"></script>
+
+    <script src="js/scroll.js"></script>
+
+    <script src="js/counter.js"></script>
+
+    <script src="js/whatsapp.js"></script>
+
+    <script src="js/particles.js"></script>
+
+</body>
+
+</html>
